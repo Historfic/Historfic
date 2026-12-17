@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/2%2B-Years_of_Experience-12A594?style=for-the-badge&labelColor=1F2937" alt="2+ Years of Experience"/>
+  <img src="https://img.shields.io/badge/3%2B-Years_of_Experience-12A594?style=for-the-badge&labelColor=1F2937" alt="3+ Years of Experience"/>
   <img src="https://img.shields.io/badge/50%2B-Projects_Completed-12A594?style=for-the-badge&labelColor=1F2937" alt="50+ Projects Completed"/>
   <img src="https://img.shields.io/badge/20%2B-Clients_Served-12A594?style=for-the-badge&labelColor=1F2937" alt="20+ Clients Served"/>
 </p>
