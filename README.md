@@ -21,9 +21,6 @@
   <a href="https://www.upwork.com/freelancers/~01a2ed0ec55b03ceea">
     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
   </a>
-  <a href="mailto:raffymcfee@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
 </p>
 
 <p align="center">
@@ -276,9 +273,6 @@
 <p align="center">
   <a href="https://calendly.com/raffymcfee/30min">
     <img src="https://img.shields.io/badge/Book_a_Discovery_Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a Discovery Call"/>
-  </a>
-  <a href="mailto:raffymcfee@gmail.com">
-    <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email"/>
   </a>
 </p>
 
