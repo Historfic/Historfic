@@ -12,7 +12,7 @@
   <a href="https://calendly.com/raffymcfee/30min">
     <img src="https://img.shields.io/badge/Book_a_Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a Call"/>
   </a>
-  <a href="https://www.rafaelbashan.tech/">
+  <a href="https://historfic.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/rafael-bashan-88486620b/">
